@@ -1,0 +1,33 @@
+# Table 2 / Table 6: per-task accuracy of each condition on one shared question set.
+# Read by evaluation/score_table2.py. Results directories are passed on the command line as NAME=DIR, where NAME is a
+# condition below.
+
+# The 17 evaluated task types; macro accuracy is the unweighted mean over these tasks.
+tasks:
+  - geometric_configuration
+  - view_hallucination
+  - material_transparency
+  - spatial_distance
+  - unobserved_change
+  - physical_contact
+  - spatial_relations
+  - reflection_authoring
+  - linear_alignment
+  - correspondence
+  - regional_boundary
+  - stacking_stability
+  - traversable_passage
+  - connectivity
+  - long_term_navigation
+  - inclined_plane
+  - rigid_containment
+
+# Column order and labels.
+conditions:
+  benchmark_non_thinking: Benchmark setup, Non-thinking
+  benchmark_full_thinking: Benchmark setup, Full-thinking
+  goals_review_non_thinking: Goals/review, Non-thinking
+  goals_review_answer_only: Goals/review, Answer-only
+  goals_review_full_thinking: Goals/review, Full-thinking
+  gt_non_thinking: GT, Non-thinking
+  gt_answer_only: GT, Answer-only

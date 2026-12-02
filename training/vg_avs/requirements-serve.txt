@@ -1,0 +1,2 @@
+# Separate environment prevents vLLM's torch pins from changing training.
+vllm==0.31.0

@@ -1,0 +1,221 @@
+{
+ "description": "material_transparency questions whose start view is degenerate (black, a blank wall or panel at close range, the inside of furniture, the ceiling, or outside the building). They are removed from every condition.",
+ "questions": [
+  {
+   "key": "Perceptual Grounding/Material Transparency/Beechwood_0_int/bathroom_0/Beechwood_0_int__bathroom_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Beechwood_0_int/bathroom_0/Beechwood_0_int__bathroom_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Beechwood_0_int/kitchen_0/Beechwood_0_int__kitchen_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Beechwood_0_int/kitchen_0/Beechwood_0_int__kitchen_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Beechwood_1_int/bathroom_0/Beechwood_1_int__bathroom_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Beechwood_1_int/bathroom_0/Beechwood_1_int__bathroom_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Benevolence_0_int/empty_room_0/Benevolence_0_int__empty_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Benevolence_0_int/empty_room_0/Benevolence_0_int__empty_room_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Benevolence_1_int/living_room_0/Benevolence_1_int__living_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Benevolence_1_int/living_room_0/Benevolence_1_int__living_room_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Benevolence_2_int/closet_1/Benevolence_2_int__closet_1.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Benevolence_2_int/closet_1/Benevolence_2_int__closet_1__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Ihlen_1_int/bedroom_1/Ihlen_1_int__bedroom_1.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Ihlen_1_int/bedroom_1/Ihlen_1_int__bedroom_1__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_0_int/closet_0/Merom_0_int__closet_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_0_int/closet_0/Merom_0_int__closet_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_0_int/storage_room_0/Merom_0_int__storage_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_0_int/storage_room_0/Merom_0_int__storage_room_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_0_int/utility_room_0/Merom_0_int__utility_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_0_int/utility_room_0/Merom_0_int__utility_room_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_1_int/kitchen_0/Merom_1_int__kitchen_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_1_int/kitchen_0/Merom_1_int__kitchen_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_1_int/staircase_0/Merom_1_int__staircase_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_1_int/staircase_0/Merom_1_int__staircase_0__1.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_1_int/staircase_0/Merom_1_int__staircase_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Merom_1_int/staircase_0/Merom_1_int__staircase_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_0_garden/private_office_0/Pomaria_0_garden__private_office_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_0_garden/private_office_0/Pomaria_0_garden__private_office_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_0_int/bathroom_0/Pomaria_0_int__bathroom_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_0_int/bathroom_0/Pomaria_0_int__bathroom_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_0_int/storage_room_0/Pomaria_0_int__storage_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_0_int/storage_room_0/Pomaria_0_int__storage_room_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_1_int/pantry_room_0/Pomaria_1_int__pantry_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_1_int/pantry_room_0/Pomaria_1_int__pantry_room_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_2_int/closet_0/Pomaria_2_int__closet_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_2_int/closet_0/Pomaria_2_int__closet_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_2_int/corridor_0/Pomaria_2_int__corridor_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Pomaria_2_int/corridor_0/Pomaria_2_int__corridor_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Wainscott_0_garden/storage_room_0/Wainscott_0_garden__storage_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Wainscott_0_garden/storage_room_0/Wainscott_0_garden__storage_room_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Wainscott_0_int/corridor_0/Wainscott_0_int__corridor_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/Wainscott_0_int/corridor_0/Wainscott_0_int__corridor_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_left/meeting_room_0/office_cubicles_left__meeting_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_left/private_office_0/office_cubicles_left__private_office_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_left/private_office_0/office_cubicles_left__private_office_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_left/private_office_3/office_cubicles_left__private_office_3.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_left/private_office_3/office_cubicles_left__private_office_3__1.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_left/private_office_3/office_cubicles_left__private_office_3__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_left/private_office_3/office_cubicles_left__private_office_3__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_right/copy_room_0/office_cubicles_right__copy_room_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_right/copy_room_0/office_cubicles_right__copy_room_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_cubicles_right/lobby_0/office_cubicles_right__lobby_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_large/bathroom_0/office_large__bathroom_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/office_large/bathroom_0/office_large__bathroom_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/restaurant_brunch/bar_0/restaurant_brunch__bar_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/restaurant_brunch/bar_0/restaurant_brunch__bar_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/restaurant_cafeteria/bathroom_0/restaurant_cafeteria__bathroom_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/restaurant_cafeteria/bathroom_0/restaurant_cafeteria__bathroom_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_biology/biology_lab_0/school_biology__biology_lab_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_biology/biology_lab_0/school_biology__biology_lab_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_biology/corridor_0/school_biology__corridor_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_biology/corridor_0/school_biology__corridor_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_computer_lab_and_infirmary/bathroom_0/school_computer_lab_and_infirmary__bathroom_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_computer_lab_and_infirmary/bathroom_0/school_computer_lab_and_infirmary__bathroom_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_geography/bathroom_0/school_geography__bathroom_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_geography/bathroom_0/school_geography__bathroom_0__1.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_geography/bathroom_0/school_geography__bathroom_0__no.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_geography/bathroom_0/school_geography__bathroom_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_geography/corridor_0/school_geography__corridor_0.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_geography/corridor_0/school_geography__corridor_0__yes.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_gym/locker_room_1/school_gym__locker_room_1.json"
+  },
+  {
+   "key": "Perceptual Grounding/Material Transparency/school_gym/locker_room_1/school_gym__locker_room_1__no.json"
+  }
+ ]
+}

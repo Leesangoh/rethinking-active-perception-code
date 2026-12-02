@@ -1,0 +1,84 @@
+{"task": "connectivity", "metadata": "dataset/json_clean/Cognitive Mapping/Connectivity/restaurant_hotel/full_scene/q_002.json"}
+{"task": "connectivity", "metadata": "dataset/json_clean/Cognitive Mapping/Connectivity/Beechwood_0_int/full_scene/q_001.json"}
+{"task": "connectivity", "metadata": "dataset/json_clean/Cognitive Mapping/Connectivity/Beechwood_0_int/full_scene/q_005.json"}
+{"task": "connectivity", "metadata": "dataset/json_clean/Cognitive Mapping/Connectivity/Benevolence_1_int/full_scene/q_007.json"}
+{"task": "connectivity", "metadata": "dataset/json_clean/Cognitive Mapping/Connectivity/house_double_floor_upper/full_scene/q_004.json"}
+{"task": "correspondence", "metadata": "dataset/json_clean/Specular Reflection/Correspondence/Benevolence_0_int/empty_room_0/q_006.json"}
+{"task": "correspondence", "metadata": "dataset/json_clean/Specular Reflection/Correspondence/restaurant_asian/kitchen_0/q_007.json"}
+{"task": "correspondence", "metadata": "dataset/json_clean/Specular Reflection/Correspondence/grocery_store_half_stocked/grocery_store_0/q_006.json"}
+{"task": "correspondence", "metadata": "dataset/json_clean/Specular Reflection/Correspondence/Ihlen_0_int/garage_0/q_003.json"}
+{"task": "correspondence", "metadata": "dataset/json_clean/Specular Reflection/Correspondence/office_large/break_room_0/q_001.json"}
+{"task": "geometric_configuration", "metadata": "dataset/json_clean/Spatial Relations/Geometric Configuration/Ihlen_0_int/dining_room_0/Ihlen_0_int__dining_room_0_3__eq.json"}
+{"task": "geometric_configuration", "metadata": "dataset/json_clean/Spatial Relations/Geometric Configuration/restaurant_asian/dining_room_0/restaurant_asian__dining_room_0_3__eq.json"}
+{"task": "geometric_configuration", "metadata": "dataset/json_clean/Spatial Relations/Geometric Configuration/grocery_store_cafe/bar_0/grocery_store_cafe__bar_0_0__eq.json"}
+{"task": "geometric_configuration", "metadata": "dataset/json_clean/Spatial Relations/Geometric Configuration/office_large/corridor_2/office_large__corridor_2_1.json"}
+{"task": "geometric_configuration", "metadata": "dataset/json_clean/Spatial Relations/Geometric Configuration/restaurant_cafeteria/corridor_0/restaurant_cafeteria__corridor_0_2__eq.json"}
+{"task": "inclined_plane", "metadata": "dataset/json_clean/Physical Dynamics/Inclined Plane/grocery_store_cafe/grocery_store_0/grocery_store_cafe__grocery_store_0__run_000.json"}
+{"task": "inclined_plane", "metadata": "dataset/json_clean/Physical Dynamics/Inclined Plane/Beechwood_0_garden/utility_room_0/Beechwood_0_garden__utility_room_0__run_000.json"}
+{"task": "inclined_plane", "metadata": "dataset/json_clean/Physical Dynamics/Inclined Plane/restaurant_cafeteria/bathroom_0/restaurant_cafeteria__bathroom_0__run_000.json"}
+{"task": "inclined_plane", "metadata": "dataset/json_clean/Physical Dynamics/Inclined Plane/Merom_0_garden/utility_room_0/Merom_0_garden__utility_room_0__run_000.json"}
+{"task": "inclined_plane", "metadata": "dataset/json_clean/Physical Dynamics/Inclined Plane/house_single_floor/kitchen_0/house_single_floor__kitchen_0__run_000.json"}
+{"task": "linear_alignment", "metadata": "dataset/json_clean/Spatial Relations/Linear Alignment/Merom_0_garden/living_room_0/Merom_0_garden__living_room_0.json"}
+{"task": "linear_alignment", "metadata": "dataset/json_clean/Spatial Relations/Linear Alignment/Beechwood_0_garden/corridor_0/Beechwood_0_garden__corridor_0.json"}
+{"task": "linear_alignment", "metadata": "dataset/json_clean/Spatial Relations/Linear Alignment/grocery_store_cafe/grocery_store_0/grocery_store_cafe__grocery_store_0.json"}
+{"task": "linear_alignment", "metadata": "dataset/json_clean/Spatial Relations/Linear Alignment/Beechwood_0_garden/utility_room_0/Beechwood_0_garden__utility_room_0.json"}
+{"task": "linear_alignment", "metadata": "dataset/json_clean/Spatial Relations/Linear Alignment/house_single_floor/childs_room_1/house_single_floor__childs_room_1.json"}
+{"task": "long_term_navigation", "metadata": "dataset/json_clean/Cognitive Mapping/Long-Term Navigation/Beechwood_1_int/full_scene/q_007.json"}
+{"task": "long_term_navigation", "metadata": "dataset/json_clean/Cognitive Mapping/Long-Term Navigation/Merom_0_garden/full_scene/q_007.json"}
+{"task": "long_term_navigation", "metadata": "dataset/json_clean/Cognitive Mapping/Long-Term Navigation/Beechwood_1_int/full_scene/q_010.json"}
+{"task": "long_term_navigation", "metadata": "dataset/json_clean/Cognitive Mapping/Long-Term Navigation/house_double_floor_upper/full_scene/q_003.json"}
+{"task": "long_term_navigation", "metadata": "dataset/json_clean/Cognitive Mapping/Long-Term Navigation/restaurant_hotel/full_scene/q_001.json"}
+{"task": "material_transparency", "metadata": "dataset/json_clean/Perceptual Grounding/Material Transparency/office_large/meeting_room_2/office_large__meeting_room_2__no.json"}
+{"task": "material_transparency", "metadata": "dataset/json_clean/Perceptual Grounding/Material Transparency/office_large/break_room_0/office_large__break_room_0__no.json"}
+{"task": "material_transparency", "metadata": "dataset/json_clean/Perceptual Grounding/Material Transparency/hall_arch_wood/empty_room_0/hall_arch_wood__empty_room_0.json"}
+{"task": "material_transparency", "metadata": "dataset/json_clean/Perceptual Grounding/Material Transparency/office_large/copy_room_0/office_large__copy_room_0__no.json"}
+{"task": "material_transparency", "metadata": "dataset/json_clean/Perceptual Grounding/Material Transparency/restaurant_asian/bathroom_0/restaurant_asian__bathroom_0__1.json"}
+{"task": "physical_contact", "metadata": "dataset/json_clean/Spatial Relations/Physical Contact/house_single_floor/living_room_1/house_single_floor__living_room_1.json"}
+{"task": "physical_contact", "metadata": "dataset/json_clean/Spatial Relations/Physical Contact/Beechwood_1_int/childs_room_0/Beechwood_1_int__childs_room_0.json"}
+{"task": "physical_contact", "metadata": "dataset/json_clean/Spatial Relations/Physical Contact/Merom_1_int/corridor_0/Merom_1_int__corridor_0.json"}
+{"task": "physical_contact", "metadata": "dataset/json_clean/Spatial Relations/Physical Contact/Merom_0_garden/living_room_0/Merom_0_garden__living_room_0.json"}
+{"task": "physical_contact", "metadata": "dataset/json_clean/Spatial Relations/Physical Contact/Benevolence_0_int/empty_room_0/Benevolence_0_int__empty_room_0.json"}
+{"task": "reflection_authoring", "metadata": "dataset/json_clean/Specular Reflection/Reflection Authoring/Benevolence_0_int/empty_room_0/q_001.json"}
+{"task": "reflection_authoring", "metadata": "dataset/json_clean/Specular Reflection/Reflection Authoring/Benevolence_1_int/kitchen_0/q_003.json"}
+{"task": "reflection_authoring", "metadata": "dataset/json_clean/Specular Reflection/Reflection Authoring/restaurant_hotel/dining_room_0/q_000.json"}
+{"task": "reflection_authoring", "metadata": "dataset/json_clean/Specular Reflection/Reflection Authoring/restaurant_hotel/dining_room_0/q_005.json"}
+{"task": "reflection_authoring", "metadata": "dataset/json_clean/Specular Reflection/Reflection Authoring/Ihlen_1_int/living_room_0/q_007.json"}
+{"task": "regional_boundary", "metadata": "dataset/json_clean/Cognitive Mapping/Regional Boundary/hotel_suite_large/full_scene/q_010.json"}
+{"task": "regional_boundary", "metadata": "dataset/json_clean/Cognitive Mapping/Regional Boundary/Merom_0_garden/full_scene/q_010.json"}
+{"task": "regional_boundary", "metadata": "dataset/json_clean/Cognitive Mapping/Regional Boundary/Benevolence_1_int/full_scene/q_024.json"}
+{"task": "regional_boundary", "metadata": "dataset/json_clean/Cognitive Mapping/Regional Boundary/grocery_store_asian/full_scene/q_025.json"}
+{"task": "regional_boundary", "metadata": "dataset/json_clean/Cognitive Mapping/Regional Boundary/restaurant_brunch/full_scene/q_023.json"}
+{"task": "rigid_containment", "metadata": "dataset/json_clean/Physical Structure/Rigid Containment/restaurant_hotel/lobby_0/restaurant_hotel_scene_dict_storage2_1_revised__2.json"}
+{"task": "rigid_containment", "metadata": "dataset/json_clean/Physical Structure/Rigid Containment/Beechwood_1_int/television_room_0/Beechwood_1_int_scene_dict_storage2_1_revised__1.json"}
+{"task": "rigid_containment", "metadata": "dataset/json_clean/Physical Structure/Rigid Containment/Benevolence_1_int/living_room_0/Benevolence_1_int_scene_dict_storage2_2_revised__1.json"}
+{"task": "rigid_containment", "metadata": "dataset/json_clean/Physical Structure/Rigid Containment/Beechwood_1_int/television_room_0/Beechwood_1_int_scene_dict_storage2_1_revised__criterion_1.json"}
+{"task": "spatial_distance", "metadata": "dataset/json_clean/Metric Comparison/Spatial Distance/Beechwood_0_garden/dining_room_0/Beechwood_0_garden__dining_room_0_1.json"}
+{"task": "spatial_distance", "metadata": "dataset/json_clean/Metric Comparison/Spatial Distance/restaurant_hotel/dining_room_0/restaurant_hotel__dining_room_0_1.json"}
+{"task": "spatial_distance", "metadata": "dataset/json_clean/Metric Comparison/Spatial Distance/restaurant_asian/dining_room_0/restaurant_asian__dining_room_0_1.json"}
+{"task": "spatial_distance", "metadata": "dataset/json_clean/Metric Comparison/Spatial Distance/Merom_0_int/playroom_0/Merom_0_int__playroom_0_0.json"}
+{"task": "spatial_distance", "metadata": "dataset/json_clean/Metric Comparison/Spatial Distance/restaurant_urban/kitchen_0/restaurant_urban__kitchen_0_0.json"}
+{"task": "spatial_relations", "metadata": "dataset/json_clean/Specular Reflection/Spatial Relations/house_double_floor_upper/bathroom_0/q_006.json"}
+{"task": "spatial_relations", "metadata": "dataset/json_clean/Specular Reflection/Spatial Relations/Ihlen_1_int/kitchen_0/q_005.json"}
+{"task": "spatial_relations", "metadata": "dataset/json_clean/Specular Reflection/Spatial Relations/Merom_1_int/childs_room_0/q_004.json"}
+{"task": "spatial_relations", "metadata": "dataset/json_clean/Specular Reflection/Spatial Relations/office_large/copy_room_1/q_004.json"}
+{"task": "spatial_relations", "metadata": "dataset/json_clean/Specular Reflection/Spatial Relations/restaurant_asian/kitchen_0/q_004.json"}
+{"task": "stacking_stability", "metadata": "dataset/json_clean/Physical Dynamics/Stacking & Stability/Merom_0_int/bathroom_0/Merom_0_int__bathroom_0.json"}
+{"task": "stacking_stability", "metadata": "dataset/json_clean/Physical Dynamics/Stacking & Stability/restaurant_cafeteria/dining_room_0/restaurant_cafeteria__dining_room_0.json"}
+{"task": "stacking_stability", "metadata": "dataset/json_clean/Physical Dynamics/Stacking & Stability/house_double_floor_lower/garden_0/house_double_floor_lower__garden_0.json"}
+{"task": "stacking_stability", "metadata": "dataset/json_clean/Physical Dynamics/Stacking & Stability/Merom_1_int/bathroom_0/Merom_1_int__bathroom_0.json"}
+{"task": "stacking_stability", "metadata": "dataset/json_clean/Physical Dynamics/Stacking & Stability/grocery_store_cafe/bathroom_0/grocery_store_cafe__bathroom_0.json"}
+{"task": "traversable_passage", "metadata": "dataset/json_clean/Cognitive Mapping/Traversable Passage/house_double_floor_upper/full_scene/q_004.json"}
+{"task": "traversable_passage", "metadata": "dataset/json_clean/Cognitive Mapping/Traversable Passage/Beechwood_0_int/full_scene/q_006.json"}
+{"task": "traversable_passage", "metadata": "dataset/json_clean/Cognitive Mapping/Traversable Passage/Beechwood_0_garden/full_scene/q_004.json"}
+{"task": "traversable_passage", "metadata": "dataset/json_clean/Cognitive Mapping/Traversable Passage/Merom_1_int/full_scene/q_004.json"}
+{"task": "traversable_passage", "metadata": "dataset/json_clean/Cognitive Mapping/Traversable Passage/grocery_store_cafe/full_scene/q_002.json"}
+{"task": "unobserved_change", "metadata": "dataset/json_clean/Temporal Understanding/Unobserved Change/house_double_floor_upper/bathroom_0/current_state_reasoning__q_001.json"}
+{"task": "unobserved_change", "metadata": "dataset/json_clean/Temporal Understanding/Unobserved Change/restaurant_urban/kitchen_0/change_identification__q_000.json"}
+{"task": "unobserved_change", "metadata": "dataset/json_clean/Temporal Understanding/Unobserved Change/Ihlen_1_int/bedroom_2/current_state_reasoning__q_001.json"}
+{"task": "unobserved_change", "metadata": "dataset/json_clean/Temporal Understanding/Unobserved Change/hotel_gym_spa/gym_0/current_state_reasoning__q_001.json"}
+{"task": "unobserved_change", "metadata": "dataset/json_clean/Temporal Understanding/Unobserved Change/Merom_0_garden/playroom_0/current_state_reasoning__q_001.json"}
+{"task": "view_hallucination", "metadata": "dataset/json_clean/Perceptual Grounding/View Hallucination/Ihlen_1_int/bathroom_0/Ihlen_1_int__bathroom_0_0.json"}
+{"task": "view_hallucination", "metadata": "dataset/json_clean/Perceptual Grounding/View Hallucination/Ihlen_1_int/bathroom_0/Ihlen_1_int__bathroom_0_3.json"}
+{"task": "view_hallucination", "metadata": "dataset/json_clean/Perceptual Grounding/View Hallucination/office_large/meeting_room_1/office_large__meeting_room_1_1.json"}
+{"task": "view_hallucination", "metadata": "dataset/json_clean/Perceptual Grounding/View Hallucination/Merom_0_garden/playroom_0/Merom_0_garden__playroom_0_1.json"}
+{"task": "view_hallucination", "metadata": "dataset/json_clean/Perceptual Grounding/View Hallucination/house_single_floor/utility_room_0/house_single_floor__utility_room_0_2.json"}

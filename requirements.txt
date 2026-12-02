@@ -1,0 +1,14 @@
+# Python packages the actor needs on top of the simulator image stanfordvl/behavior:3.9.1
+# (conda env "behavior", Python 3.11). Installed by docker/Dockerfile.
+#
+# The image already provides OmniGibson 3.9.1, torch, numpy, scipy, opencv, Pillow, PyYAML, requests
+# and httpx. The pins fix the OpenAI SDK and the versions of its dependencies installed with it
+# (httpx is pinned so the install keeps the preinstalled one).
+openai==2.53.0
+httpx==0.28.1
+jiter==0.16.0
+pydantic==2.13.4
+pydantic_core==2.46.4
+
+# Tests (CPU only, no simulator): pytest 9.1.1 and jsonschema 4.26.0 are preinstalled in the image.
+# Run them with: python -m pytest -p no:cacheprovider

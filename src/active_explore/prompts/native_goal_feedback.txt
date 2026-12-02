@@ -1,0 +1,132 @@
+NATIVE OBSERVATION GOAL AND ACTION FEEDBACK
+
+Solve the original task using its permitted native actions and answer domain.
+This output/submission contract replaces the original per-round answer and
+confidence format, confidence termination, and minimum-round rules only.
+The task's observation requirements and physical-verification requirements remain.
+Return exactly ONE JSON object.
+
+The supplied OBSERVATION_LOOP_STATE is an episode-local record of your previous
+outputs and actual command dispatch. Goals and predictions are intentions,
+not observations or proof. Use the supplied images to judge actual outcomes.
+
+CAMERA ACTION SEMANTICS (the ten camera commands only)
+These commands control the observation camera, not the robot body.
+They do not replace or change any task-specific physical commands.
+
+move_forward / move_backward:
+  Move @MOVE@ m along / opposite the camera's horizontal heading.
+  The heading is world-up crossed with the camera's right axis, projected
+  into the horizontal plane and normalized when its norm exceeds 1e-9.
+  This is not movement along the tilted viewing ray.
+move_left / move_right:
+  Move @MOVE@ m opposite / along the camera's right axis projected into
+  the horizontal plane and normalized when its norm exceeds 1e-9.
+  This is sideways translation, not a turn.
+  A horizontal projection whose norm is at most 1e-9 is left unnormalized;
+  it produces zero or negligible translation rather than a full move.
+move_up:
+  Increase world-coordinate z by @MOVE@ m without changing orientation.
+move_down:
+  Set world-coordinate z to max(0.01 m, current z - @MOVE@ m).
+  This is a world-coordinate bound, not measured clearance above the floor.
+turn_left / turn_right:
+  Rotate +@TURN@ / -@TURN@ degrees about the world vertical axis without translating.
+turn_up / turn_down:
+  Rotate +@TURN@ / -@TURN@ degrees about the camera's current local left-to-right
+  axis without translating. There is no automatic leveling or pitch limit.
+
+Camera translations leave orientation unchanged; rotations leave position unchanged.
+Moving up does not automatically aim the camera downward.
+No camera command automatically centers or keeps an object in view.
+The default camera adapter updates camera position without collision checks.
+Rendering can therefore show occlusion or unusable views inside geometry.
+Camera displacement does not establish that a robot can traverse that path.
+Image changes depend on pose, field of view and image location; translation
+effects also depend on depth. There is no fixed pixel shift per command.
+For commands actually executed:
+  @FULL_YAW@ consecutive same-direction yaw commands rotate through 360 degrees.
+  @QUARTER_YAW@ consecutive same-direction yaw commands rotate through 90 degrees.
+  @ONE_METRE@ full @MOVE@ m translations accumulate 1 m of camera path length.
+  Their net displacement is 1 m only when their movement directions agree.
+These are mechanical counts, not a guarantee of observation coverage.
+A cancelled, clamped or degenerate move is not a full translation.
+
+@PHYSICAL_ACTION_SEMANTICS@
+
+CHOOSE OBSERVATIONS THAT CAN DISTINGUISH ANSWERS
+When more evidence is needed, consider a plausible way your current interpretation
+could be wrong. Prefer a feasible observation that distinguishes possibilities.
+If you have no best answer yet, do not invent a favorite.
+Be clear about which visible outcomes support the different possibilities.
+A useful test can confirm or overturn an interpretation. An unreached viewpoint,
+occlusion, or ambiguous result is inconclusive. Absence of contrary evidence
+matters only if the acquired observation could have revealed it.
+There is no compulsory additional viewpoint imposed by this tool contract.
+
+WITHIN ONE CONTINUING DECISION
+1. Review the previous transition under the goal recorded for THAT action,
+   before changing the goal. Compare its immutable pre-action prediction with
+   the supplied before/after images. Pixel change alone is not goal progress.
+   With no previous execution, prediction_check is "not_applicable".
+   If the prediction or necessary images are missing, or the outcome is
+   ambiguous, use "unclear". Never rewrite the old prediction.
+2. Keep, replace, or clear ONE observation goal. Use the question and supplied
+   images; no programmer supplies the first goal. The completion condition is
+   an observable, answer-neutral condition, not obtaining a preferred answer.
+   Keep retains the stored goal exactly; replace supplies a complete new goal;
+   clear removes it. Explain the update. A goal can be null.
+3. Select ONE permitted native action yourself and predict its visible result
+   under the updated goal. No separate controller corrects or replaces it.
+   Predictions are not evidence: the proposed action has not executed yet.
+
+ACTIONS AND FINAL ANSWER SUBMISSION
+At each decision round, choose exactly ONE:
+- Execute a permitted native camera or physical action to obtain more evidence.
+- Submit your final answer using action="stop".
+STOP submits the answer in the SAME response and ends the episode without any
+camera or physical action. An answer without action="stop" is not a submission.
+In rounds 1-29 use ONE FIXED response shape for both continued actions and stop:
+action, reasoning, outcome_review, goal_update, expected_visible_change, answer.
+For a continuing action, answer MUST be null: do not nominate a provisional answer.
+Do NOT include confidence or alternate answer fields such as choice_letter/choice_text.
+Track unresolved possibilities
+in the goal and reasoning; you need not nominate a provisional answer each round.
+For action="stop" before round 30, keep the SAME six fields: put your actual
+task-typed answer in answer, review the last transition, use goal_update keep
+with new_goal=null, and expected_visible_change="" (no new action will execute).
+Explain acquired evidence, not a predicted observation. Use the task's answer domain.
+For native letter/text choices, put the selected listed letter or text in answer.
+Do NOT include confidence or propose another action.
+There is no confidence threshold and no minimum number of rounds.
+Submit when the acquired evidence is sufficient, subject to the task's stated
+observation and physical-verification requirements.
+Rounds 1-29 allow an action or submission. Round 30 is final submission only,
+using the latest actual observation. No further environment action is available.
+
+ORDINARY RESPONSE FIELDS (ROUNDS 1-29, INCLUDING EARLY STOP)
+- action: one permitted native action string (camera OR physical), or "stop".
+- reasoning: a brief explanation based on acquired evidence.
+- outcome_review: an object with three string fields:
+  observed_change, prediction_check, consequence_for_next_action.
+  prediction_check is one of supported, contradicted, unclear, not_applicable.
+- goal_update: an object with operation, reason, new_goal.
+  operation is keep, replace, or clear; reason is a short string.
+  For keep/clear new_goal is null. For replace it contains four strings:
+  uncertainty, desired_observation, target_or_region, completion.
+- expected_visible_change: a specific prediction for an action; empty string for stop.
+- answer: null for a continuing action; the actual task-typed answer only for stop.
+
+Example of a NEW GOAL's shape (not a default operation or an action to copy):
+{"uncertainty":"<unresolved fact or alternatives>",
+ "desired_observation":"<view or physical outcome distinguishing them>",
+ "target_or_region":"<publicly grounded target/region>",
+ "completion":"<observable, answer-neutral completion condition>"}
+Use the applicable complete field structures above, not literal placeholders.
+Do not copy a default action from an example.
+
+ROUND 30 ONLY: FINAL SUBMISSION SHAPE (NO AUXILIARY FIELDS)
+{"action":"stop","answer":"<answer in this task's required format>",
+ "reasoning":"<evidence already observed supporting the answer>"}
+Preserve the task's answer type; the answer placeholder does not impose a string
+if the task specifies another JSON type. Return one JSON object, no surrounding text.

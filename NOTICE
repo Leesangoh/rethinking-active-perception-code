@@ -1,0 +1,6 @@
+This code builds on ESI-Bench (https://github.com/ESI-Bench/ESI-Bench), released under the MIT License
+(see LICENSE-ESI-Bench).
+The actor in src/active_explore/ and its entry point src/main.py are derived from ESI-Bench's
+active-exploration code; its task modules are adapted from ESI-Bench's task modules. The simulator is
+OmniGibson / BEHAVIOR-1K (https://github.com/StanfordVL/BEHAVIOR-1K), which is used under its own license
+and asset terms and is not redistributed here.
